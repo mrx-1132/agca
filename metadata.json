@@ -1,0 +1,6 @@
+{
+  "name": "سامانه مدیریت شهربازی سرپوشیده",
+  "description": "نرم‌افزار جامع مدیریت عملیات، جلسات، بازی‌ها، تعرفه‌ها، بوفه، فاکتور و حسابداری شهربازی سرپوشیده",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
